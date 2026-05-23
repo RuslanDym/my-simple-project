@@ -1,0 +1,5 @@
+bin/
+.gitignore
+data/data.txt
+*.jpg
+*.png
